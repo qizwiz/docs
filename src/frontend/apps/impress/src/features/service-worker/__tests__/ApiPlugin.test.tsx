@@ -60,7 +60,7 @@ describe('ApiPlugin', () => {
           url: 'test-url',
           body,
         } as unknown as Request,
-        response: new Response(bodyBuffer, {
+        response: new Response(bodyBuffer as ArrayBuffer, {
           status: 200,
           statusText: 'OK',
           headers: {
@@ -89,7 +89,7 @@ describe('ApiPlugin', () => {
           url: 'test-url',
           body,
         } as unknown as Request,
-        response: new Response(bodyBuffer, {
+        response: new Response(bodyBuffer as ArrayBuffer, {
           status: 400,
           statusText: 'OK',
           headers: {

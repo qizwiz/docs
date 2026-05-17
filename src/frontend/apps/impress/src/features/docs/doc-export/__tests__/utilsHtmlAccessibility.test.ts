@@ -21,7 +21,7 @@ describe('improveHtmlAccessibility', () => {
 
       const h3 = doc.querySelector('h3');
       expect(h3).not.toBeNull();
-      expect(h3!.textContent.trim()).toBe('Title');
+      expect(h3!.textContent!.trim()).toBe('Title');
     });
 
     it('does not nest a second heading when BlockNote already outputs h1–h6', () => {
@@ -231,7 +231,7 @@ describe('improveHtmlAccessibility', () => {
     expect(pre).not.toBeNull();
     expect(pre!.className).toBe('hl-theme');
     expect(pre!.getAttribute('data-language')).toBe('js');
-    expect(pre!.querySelector('code')!.textContent.trim()).toBe('const x = 1;');
+    expect(pre!.querySelector('code')!.textContent!.trim()).toBe('const x = 1;');
   });
 
   // Images
